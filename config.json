@@ -1,0 +1,6 @@
+{
+    "input_file": "input.csv",
+    "output_file": "output/cleaned_data.csv",
+    "missing_age_value": 20,
+    "missing_mark_value": 0
+}
